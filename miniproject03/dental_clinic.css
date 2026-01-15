@@ -1,0 +1,97 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: ○Arial, sans-serif;
+}
+
+div{
+    background-color: #F1F5F9;
+}
+.header{
+    
+    background-color: #0EA5E9;
+    width: 100%;
+    height: 170px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 10px;
+    margin-top: -10px;
+}
+.header h1{
+    padding-top: 60px;
+    color: white;
+    text-align: center;
+}
+.header p{
+    padding-top: 20px;
+    color: white;
+    text-align: center;
+}
+.nva{
+    display: flex;
+    background-color:#E0F2FE ;
+    width: 95% ;
+    height: 40px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 10px;
+}
+.nva a{
+    margin-top: 0px;
+    color: rgb(20, 112, 140);
+    text-align: center;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    margin-left: 10px;
+}
+.nva a:hover{
+    color: white;
+    background-color: #0284C7;
+    transform: translateY(-6px);
+    border-radius: 5px;
+
+}
+
+.main .box{
+    width: 100%;
+    height: 100px;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-left: 20px;
+    margin-top: 20px;
+     margin-bottom: 100px;
+    
+}
+.main .confirm{
+    width: 100%;
+    height: 180px;
+    background-color: #ECFEFF;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-bottom: 100px;
+}
+.footer{
+    background-color: black;
+    width: 100%;
+    height: 150px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 0px;
+}
+.footer p{
+    padding-top: 40px;
+    color: white;
+    text-align: center;
+    line-height: 8px;
+}
+
+
